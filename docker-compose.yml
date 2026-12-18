@@ -1,0 +1,39 @@
+# Локальный стенд, повторяющий схему продакшена (design doc, раздел 4.1):
+# nginx играет роль CDN — раздаёт веб-клиент и модель с долгим кэшем
+# и проксирует /api в backend. Модели лежат в ./models (см. README).
+services:
+  api:
+    build:
+      context: .
+      target: api
+    environment:
+      PHOTOQUEST_MODEL_FILE: ${PHOTOQUEST_MODEL_FILE:-yolo11s_hardneg_640_int8.onnx}
+      PHOTOQUEST_THRESHOLDS: /app/thresholds/${PHOTOQUEST_THRESHOLDS_FILE:-thresholds_yolo11s_hardneg_640.json}
+      PHOTOQUEST_MODEL_BASE_URL: /models
+      PHOTOQUEST_WEB_DIR: ""
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-2}
+    volumes:
+      - ./models:/models:ro
+      - events:/data
+    deploy:
+      resources:
+        limits:
+          cpus: "${API_CPUS:-2}"
+          memory: 512M
+    restart: unless-stopped
+
+  edge:
+    build:
+      context: .
+      target: edge
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${EDGE_PORT:-8088}:80"
+    volumes:
+      - ./models:/srv/models:ro
+    restart: unless-stopped
+
+volumes:
+  events:

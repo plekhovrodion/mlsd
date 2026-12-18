@@ -20,7 +20,16 @@ dependencies = [
 [project.optional-dependencies]
 # Инференс и обучение YOLO (Kaggle, локальный GPU).
 yolo = ["ultralytics==8.4.207", "onnx", "onnxruntime", "onnxslim", "pillow"]
-dev = ["pytest>=8", "pre-commit>=4", "pillow"]
+# Backend игры (FastAPI) и эталонный ONNX-инференс без Ultralytics.
+service = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "prometheus-client>=0.21",
+    "onnxruntime>=1.20",
+    "pillow",
+]
+loadtest = ["locust>=2.32", "matplotlib>=3.9"]
+dev = ["pytest>=8", "pre-commit>=4", "pillow", "httpx>=0.27"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
@@ -46,6 +55,7 @@ select = [
 [tool.ruff.lint.per-file-ignores]
 # Генератор хранит код ячеек строками; длину строк проверяет ruff format в самих ноутбуках.
 "notebooks/build_notebooks.py" = ["E501"]
+"notebooks/build_hw4_notebook.py" = ["E501"]
 
 [tool.ruff.format]
 quote-style = "double"
