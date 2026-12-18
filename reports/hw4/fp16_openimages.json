@@ -1,0 +1,23 @@
+{
+  "images": 4315,
+  "openimages_ids_sha256": "51711341ebe608933b399549e4690c9b77f9e4d80d60a7790c228634c58661fc",
+  "fp16_sha256": "5e983e8da732c4628c1ffdeed4224ab23cfcfdc59ed5920f3a65d2eed9a5ad95",
+  "fp32_sha256": "2b9a8709b262ff10776760b558d95c8a2139d09aff3a3894077948d561ce4fd7",
+  "onnxruntime": "1.32.0",
+  "seconds": 310.0,
+  "decision_agreement": 0.9965545196595055,
+  "summary": [
+    {
+      "variant": "fp32",
+      "roc_auc": 0.8048648141885613,
+      "recall": 0.8989684673033228,
+      "far": 0.5350492244998304
+    },
+    {
+      "variant": "fp16",
+      "roc_auc": 0.8049162829961093,
+      "recall": 0.900659085308507,
+      "far": 0.5334451914894125
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Английский вокруг нас</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="modulepreload" href="detector.js" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Английский вокруг нас</h1>
+        <p class="privacy">Фото проверяется на этом устройстве и никуда не отправляется.</p>
+      </header>
+
+      <section id="loading" class="card">
+        <p id="loading-text">Готовим игру…</p>
+        <progress id="loading-progress" max="1" value="0"></progress>
+      </section>
+
+      <section id="task" class="card" hidden>
+        <p class="room" id="task-room"></p>
+        <h2 id="task-prompt"></h2>
+        <label class="shoot">
+          <input id="photo" type="file" accept="image/*" capture="environment" />
+          📷 Сфотографировать
+        </label>
+        <button id="skip" class="secondary" type="button">Другое задание</button>
+      </section>
+
+      <section id="checking" class="card" hidden>
+        <p>Смотрю на фото…</p>
+      </section>
+
+      <section id="result" class="card" hidden>
+        <img id="result-photo" alt="Твоё фото" />
+        <h2 id="result-title"></h2>
+        <p id="result-word" class="word"></p>
+        <p id="result-hint"></p>
+        <div class="row">
+          <button id="again" type="button">Переснять</button>
+          <button id="next" type="button">Следующее задание</button>
+        </div>
+        <details class="adult">
+          <summary>Для взрослого: игра ответила правильно?</summary>
+          <div class="row">
+            <button data-mark="correct" type="button">Да</button>
+            <button data-mark="wrong_object" type="button">Это не тот предмет</button>
+            <button data-mark="object_was_there" type="button">Предмет был в кадре</button>
+          </div>
+        </details>
+      </section>
+
+      <section id="error" class="card" hidden>
+        <h2>Что-то пошло не так</h2>
+        <p id="error-text"></p>
+        <button id="reload" type="button">Попробовать ещё раз</button>
+      </section>
+
+      <footer id="meta"></footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
