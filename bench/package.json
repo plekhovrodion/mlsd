@@ -1,0 +1,19 @@
+{
+  "name": "photoquest-bench",
+  "private": true,
+  "type": "module",
+  "description": "Сверка браузерного инференса с эталоном и замеры скорости на onnxruntime-web",
+  "scripts": {
+    "vendor": "node copy-vendor.mjs",
+    "parity": "node parity.mjs",
+    "bench": "node inference-bench.mjs",
+    "first-load": "node first-load.mjs",
+    "e2e": "node e2e.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.22.0"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

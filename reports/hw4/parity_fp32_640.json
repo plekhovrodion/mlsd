@@ -1,0 +1,9 @@
+{
+  "model": "yolo11s_hardneg_640.onnx",
+  "images": 704,
+  "pairs": 7040,
+  "max_abs_diff": 0.002424567937850952,
+  "p99_abs_diff": 0.00007957220077514648,
+  "mean_abs_diff": 0.000004027313976125284,
+  "decision_agreement": 1
+}

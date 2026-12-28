@@ -1,0 +1,13 @@
+# В образ попадают только код сервиса, веб-клиент и пороги; модели монтируются томом.
+*
+!pyproject.toml
+!README.md
+!src/
+!web/
+!deploy/nginx.conf
+!bench/package.json
+!bench/package-lock.json
+!bench/copy-vendor.mjs
+!reports/hw3/kaggle_eval_v3/thresholds_*.json
+web/vendor/
+**/__pycache__/

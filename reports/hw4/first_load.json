@@ -1,0 +1,290 @@
+[
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988357,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 4982,
+    "warm_ms": 344
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988350,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 4980,
+    "warm_ms": 341
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988310,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 9585,
+    "warm_ms": 420
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988311,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 9581,
+    "warm_ms": 411
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988269,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 23460,
+    "warm_ms": 757
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "model_bytes": 10210906,
+    "transferred_bytes": 10988270,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 23471,
+    "warm_ms": 701
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455255,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 9008,
+    "warm_ms": 330
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455267,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 9009,
+    "warm_ms": 330
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455230,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 17129,
+    "warm_ms": 405
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455228,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 17118,
+    "warm_ms": 395
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455197,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 42573,
+    "warm_ms": 715
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "model_bytes": 19004965,
+    "transferred_bytes": 20455192,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 42570,
+    "warm_ms": 714
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561073,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 15040,
+    "warm_ms": 317
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561084,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 15026,
+    "warm_ms": 321
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561037,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 29187,
+    "warm_ms": 393
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561029,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 29186,
+    "warm_ms": 368
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561034,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 72752,
+    "warm_ms": 697
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "model_bytes": 37942353,
+    "transferred_bytes": 35561041,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 72754,
+    "warm_ms": 708
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189977,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 5526,
+    "warm_ms": 296
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189977,
+    "network": {
+      "down_mbit": 20,
+      "up_mbit": 10,
+      "rtt_ms": 40
+    },
+    "cold_ms": 5492,
+    "warm_ms": 294
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189933,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 10582,
+    "warm_ms": 374
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189925,
+    "network": {
+      "down_mbit": 10,
+      "up_mbit": 5,
+      "rtt_ms": 60
+    },
+    "cold_ms": 10579,
+    "warm_ms": 384
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189892,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 26024,
+    "warm_ms": 687
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "model_bytes": 10672287,
+    "transferred_bytes": 12189933,
+    "network": {
+      "down_mbit": 4,
+      "up_mbit": 2,
+      "rtt_ms": 150
+    },
+    "cold_ms": 26010,
+    "warm_ms": 677
+  }
+]

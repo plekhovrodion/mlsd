@@ -1,0 +1,98 @@
+[
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "network": "20 Мбит/с, RTT 40 мс",
+    "runs": 2,
+    "transferred_mb": 10.9883535,
+    "cold_s": 4.981,
+    "warm_s": 0.3425
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "network": "10 Мбит/с, RTT 60 мс",
+    "runs": 2,
+    "transferred_mb": 10.9883105,
+    "cold_s": 9.583,
+    "warm_s": 0.4155
+  },
+  {
+    "model": "yolo11s_hardneg_640_int8.onnx",
+    "network": "4 Мбит/с, RTT 150 мс",
+    "runs": 2,
+    "transferred_mb": 10.9882695,
+    "cold_s": 23.4655,
+    "warm_s": 0.729
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "network": "20 Мбит/с, RTT 40 мс",
+    "runs": 2,
+    "transferred_mb": 20.455261,
+    "cold_s": 9.0085,
+    "warm_s": 0.33
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "network": "10 Мбит/с, RTT 60 мс",
+    "runs": 2,
+    "transferred_mb": 20.455229,
+    "cold_s": 17.1235,
+    "warm_s": 0.4
+  },
+  {
+    "model": "yolo11s_hardneg_640_fp16.onnx",
+    "network": "4 Мбит/с, RTT 150 мс",
+    "runs": 2,
+    "transferred_mb": 20.4551945,
+    "cold_s": 42.5715,
+    "warm_s": 0.7145
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "network": "20 Мбит/с, RTT 40 мс",
+    "runs": 2,
+    "transferred_mb": 35.5610785,
+    "cold_s": 15.033,
+    "warm_s": 0.319
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "network": "10 Мбит/с, RTT 60 мс",
+    "runs": 2,
+    "transferred_mb": 35.561033,
+    "cold_s": 29.1865,
+    "warm_s": 0.3805
+  },
+  {
+    "model": "yolo11s_hardneg_640.onnx",
+    "network": "4 Мбит/с, RTT 150 мс",
+    "runs": 2,
+    "transferred_mb": 35.5610375,
+    "cold_s": 72.753,
+    "warm_s": 0.7025
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "network": "20 Мбит/с, RTT 40 мс",
+    "runs": 2,
+    "transferred_mb": 12.189977,
+    "cold_s": 5.509,
+    "warm_s": 0.295
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "network": "10 Мбит/с, RTT 60 мс",
+    "runs": 2,
+    "transferred_mb": 12.189929,
+    "cold_s": 10.5805,
+    "warm_s": 0.379
+  },
+  {
+    "model": "yolo11n_hardneg_v2_640.onnx",
+    "network": "4 Мбит/с, RTT 150 мс",
+    "runs": 2,
+    "transferred_mb": 12.1899125,
+    "cold_s": 26.017,
+    "warm_s": 0.682
+  }
+]
